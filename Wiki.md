@@ -23,3 +23,7 @@
 # Original Proposal Video
 
 [Link to video](https://www.google.com)
+<br>
+# Final Proposal Video
+
+[Link to video](https://youtu.be/t9CgkVLK098)
