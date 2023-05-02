@@ -17,3 +17,4 @@
 ## Original Proposal
 <br>
 [Go to Original Proposal](google.com)
+[Duck Duck Go](https://duckduckgo.com "The best search engine for privacy").
