@@ -6,8 +6,9 @@
 ## Phase III
 <p> Map diagram to schema, estimate size and searches </p>
 [Go to Phase III Elaboration](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20III%20Elaboration.pdf)
-<p> Database Model Explained </p>
+<p> Database Model Explained<br>
 [Go to Phase III Narrative](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20III%20NArrative%20(3).pdf)
+</p>
 <br>
 ## Phase IV
 <p> Functional dependencies and normalization </p>
