@@ -5,6 +5,7 @@
 </p>
 <br>
 ## Phase III
+<br>
 <p> Map diagram to schema, estimate size and searches <br>
 [Go to Phase III Elaboration](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20III%20Elaboration.pdf)<br>
 Database Model Explained<br>
