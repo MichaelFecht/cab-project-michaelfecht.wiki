@@ -1,6 +1,6 @@
 # Group 15 Wiki
 <p> Proposal </p>
-[Go to Phase II](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20II.pdf)
+[ Go to Phase II ](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20II.pdf)
 <br>
 ##Phase III
 <p>Map diagram to schema, estimate size and searches</p>
