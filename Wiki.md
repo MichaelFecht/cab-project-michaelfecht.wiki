@@ -1,6 +1,6 @@
-<p> Proposal <br>
+<p> Proposal </p>
 [Go To Phase II](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20II.pdf)
-</p>
+<br>
 <br>## Phase III
 <br>
 <p> Map diagram to schema, estimate size and searches <br>
