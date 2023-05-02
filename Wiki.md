@@ -26,4 +26,4 @@
 <br>
 # Final Proposal Video
 
-[Link to video](https://youtu.be/t9CgkVLK098)
+[Link to video](https://youtu.be/Ras1rme0XPk)
