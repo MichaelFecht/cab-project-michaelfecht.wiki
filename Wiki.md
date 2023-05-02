@@ -1,5 +1,5 @@
 # Group 15 Wiki
-#Phase II
+# Phase II
 <p> Proposal </p>
 [Go](google.com)
 [Go to Phase II](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20II.pdf)
