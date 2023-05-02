@@ -14,5 +14,6 @@
 <p>Final Submission</p>
 [Go to Final Submission](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/PHASE%204.pdf)
 
-## Original Proposal<br>
-[Hi]((https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20II.pdf)
+## Original Proposal
+<br>
+[Go to Original Proposal](google.com)
