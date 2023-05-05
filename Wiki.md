@@ -14,7 +14,7 @@
 # Phase IV
 ## Functional dependencies and normalization & final submission
 
-[Go to Phase IV](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%20IV.pdf)
+[Go to Phase IV](https://github.com/TCNJ-degoodj/cab-project-15/blob/main/doc/Phase%204.pdf)
 
 [Go to Final Submission](google.com)
 <br>
